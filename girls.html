@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indian Women Athletes</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .header {
+            background-color: black;
+            color: white;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .athlete-card {
+            cursor: pointer;
+            transition: transform 0.3s;
+            margin-bottom: 30px; /* Increased from 20px to 30px */
+            height: 100%;
+        }
+        .athlete-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+        .modal-content {
+            border-radius: 15px;
+        }
+        .modal-header {
+            background-color: black;
+            color: white;
+            border-radius: 15px 15px 0 0;
+        }
+        .close {
+            color:red;
+            font-size: 1.5rem;
+        }
+        .achievement-item {
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .achievement-item:before {
+            content: "•";
+            color: #ff9933;
+            font-size: 1.5rem;
+            position: absolute;
+            left: 0;
+            top: -5px;
+        }
+        .card-container {
+            margin-bottom: 60px; /* Added margin to create space after the card row */
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>Indian Women Athletes</h1>
+        <p class="lead">Celebrating the achievements of India's sporting heroines</p>
+    </div>
+
+    <div class="container">
+        <div class="row card-container"> <!-- Added card-container class -->
+            <!-- Card 1 - P.V. Sindhu -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card athlete-card" onclick="showAchievements('sindhu')">
+                    <img src="pv18.jpg" class="card-img-top" alt="P.V. Sindhu">
+                    <div class="card-body">
+                        <h5 class="card-title">P.V. Sindhu</h5>
+                        <p class="card-text">Badminton Player</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 - Mary Kom -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card athlete-card" onclick="showAchievements('marykom')">
+                    <img src="mary1.jpg" class="card-img-top" alt="Mary Kom">
+                    <div class="card-body">
+                        <h5 class="card-title">Mary Kom</h5>
+                        <p class="card-text">Boxer</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 - Mithali Raj -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card athlete-card" onclick="showAchievements('mithali')">
+                    <img src="mithali.jpg" class="card-img-top" alt="Mithali Raj">
+                    <div class="card-body">
+                        <h5 class="card-title">Mithali Raj</h5>
+                        <p class="card-text">Cricketer</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 - Hima Das -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card athlete-card" onclick="showAchievements('hima')">
+                    <img src="hima2.jpg" class="card-img-top" alt="Hima Das">
+                    <div class="card-body">
+                        <h5 class="card-title">Hima Das</h5>
+                        <p class="card-text">Sprinter</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 5 - Dipa Karmakar -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card athlete-card" onclick="showAchievements('dipa')">
+                    <img src="dipa1.jpg" class="card-img-top" alt="Dipa Karmakar">
+                    <div class="card-body">
+                        <h5 class="card-title">Dipa Karmakar</h5>
+                        <p class="card-text">Gymnast</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 6 - Sania Mirza -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card athlete-card" onclick="showAchievements('sania')">
+                    <img src="sania.jpg" class="card-img-top" alt="Sania Mirza">
+                    <div class="card-body">
+                        <h5 class="card-title">Sania Mirza</h5>
+                        <p class="card-text">Tennis Player</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Achievement Modals -->
+    <!-- P.V. Sindhu Modal -->
+    <div id="sindhuModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">P.V. Sindhu - Achievements</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="achievement-item">First Indian woman to win an Olympic silver medal (Rio 2016)</li>
+                        <li class="achievement-item">First Indian to become Badminton World Champion (2019)</li>
+                        <li class="achievement-item">Won bronze medal at Tokyo Olympics 2020</li>
+                        <li class="achievement-item">Recipient of Padma Bhushan, India's third-highest civilian award</li>
+                        <li class="achievement-item">Only Indian to have 5 medals from World Championships</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mary Kom Modal -->
+    <div id="marykomModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Mary Kom - Achievements</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="achievement-item">Six-time World Amateur Boxing champion</li>
+                        <li class="achievement-item">Only female boxer to win a medal in each of the first seven World Championships</li>
+                        <li class="achievement-item">Bronze medal at London Olympics 2012</li>
+                        <li class="achievement-item">Padma Vibhushan awardee (India's second-highest civilian award)</li>
+                        <li class="achievement-item">Nominated as member of Rajya Sabha (Upper House of Indian Parliament)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mithali Raj Modal -->
+    <div id="mithaliModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Mithali Raj - Achievements</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="achievement-item">Highest run-scorer in women's international cricket</li>
+                        <li class="achievement-item">First player to score 7 consecutive fifties in ODIs</li>
+                        <li class="achievement-item">Led India to two World Cup finals (2005 and 2017)</li>
+                        <li class="achievement-item">Padma Shri and Arjuna Award recipient</li>
+                        <li class="achievement-item">Holds record for highest individual score in Women's Test cricket (214)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hima Das Modal -->
+    <div id="himaModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Hima Das - Achievements</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="achievement-item">First Indian athlete to win a gold medal in a track event at IAAF World U20 Championships</li>
+                        <li class="achievement-item">Nicknamed "Dhing Express" after her hometown Dhing in Assam</li>
+                        <li class="achievement-item">Won 5 gold medals in July 2019 in various European competitions</li>
+                        <li class="achievement-item">Arjuna Award recipient in 2018</li>
+                        <li class="achievement-item">Asian Games silver medalist in 400m and 4x400m mixed relay</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dipa Karmakar Modal -->
+    <div id="dipaModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Dipa Karmakar - Achievements</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="achievement-item">First Indian female gymnast to compete in Olympics (Rio 2016)</li>
+                        <li class="achievement-item">First Indian gymnast to win a gold medal at a global event (2018)</li>
+                        <li class="achievement-item">Mastered the Produnova vault (one of the most difficult vaults in gymnastics)</li>
+                        <li class="achievement-item">Padma Shri and Rajiv Gandhi Khel Ratna awardee</li>
+                        <li class="achievement-item">Bronze medal at 2014 Commonwealth Games</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sania Mirza Modal -->
+    <div id="saniaModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Sania Mirza - Achievements</h5>
+                    <button type="button" class="close" data-bs-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <ul class="list-unstyled">
+                        <li class="achievement-item">First Indian to win a WTA title (2005)</li>
+                        <li class="achievement-item">Former doubles World No. 1 (held position for 91 weeks)</li>
+                        <li class="achievement-item">Six Grand Slam titles (3 in women's doubles, 3 in mixed doubles)</li>
+                        <li class="achievement-item">Padma Bhushan and Arjuna Award recipient</li>
+                        <li class="achievement-item">Multiple medals at Asian Games and Commonwealth Games</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS and Popper.js -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        function showAchievements(athlete) {
+            // Initialize Bootstrap modal
+            var modal = new bootstrap.Modal(document.getElementById(athlete + 'Modal'));
+            modal.show();
+        }
+    </script>
+</body>
+</html>
